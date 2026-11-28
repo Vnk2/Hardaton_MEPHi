@@ -1,0 +1,76 @@
+# {05D8C294-F295-4dfb-9D01-096BD04049F4}
+# GenApi persistence file (version 3.0.1)
+# Device = HIKROBOT::HIKCamera -- HIKROBOT U3V Vision Camera Interface -- Device version = 1.0.0 -- Product GUID = EE4B7E09-DA29-4956-A1EC-212263331CFC -- Product version GUID = 3a24a9d6-13c7-4690-a90a-06dd73284b5d
+# BoardDeviceType = 4213
+# DeviceVendorName = Hikrobot
+# DeviceModelName = MV-CU120-10UC
+# DeviceVersion = V2.2.0 240702 1307841
+# DeviceFirmwareVersion = V2.2.0 2407021307841 24040811
+# SaveTime = Saturday, November 28, 2026 12:54:51
+GainAuto	Continuous
+BalanceColorTempMode	NarrowMode
+Gamma	0.4
+GammaEnable	1
+AcquisitionFrameRate	30
+AcquisitionFrameRateEnable	0
+ExposureTime	5000
+ReverseX	0
+PixelFormat	BayerRG8
+BinningMode	Sum
+LineSelector	Line1
+LineMode	Strobe
+LineSelector	Line2
+LineMode	Input
+LineSelector	Line2
+LineSelector	Line1
+LineSource	ExposureStartActive
+LineSelector	Line2
+LineSelector	Line1
+LineInverter	0
+LineSelector	Line2
+LineSelector	Line1
+StrobeEnable	0
+LineSelector	Line2
+LineSelector	Line0
+LineDebouncerTime	50
+LineSelector	Line2
+LineDebouncerTime	50
+LineSelector	Line2
+LineSelector	Line1
+StrobeLineDuration	0
+LineSelector	Line2
+LineSelector	Line1
+StrobeLineDelay	0
+LineSelector	Line2
+RegionSelector	Region0
+Width	4024
+RegionSelector	Region0
+RegionSelector	Region0
+Height	3036
+RegionSelector	Region0
+RegionSelector	Region0
+OffsetX	0
+RegionSelector	Region0
+RegionSelector	Region0
+OffsetY	0
+RegionSelector	Region0
+TestPatternGeneratorSelector	Region0
+TestPattern	Off
+TestPatternGeneratorSelector	Region0
+TriggerSelector	FrameBurstStart
+TriggerMode	Off
+TriggerSelector	FrameBurstStart
+TriggerSelector	FrameBurstStart
+TriggerSource	Line0
+TriggerSelector	FrameBurstStart
+TriggerSelector	FrameBurstStart
+TriggerActivation	RisingEdge
+TriggerSelector	FrameBurstStart
+TriggerSelector	FrameBurstStart
+TriggerDelay	0
+TriggerSelector	FrameBurstStart
+LineSelector	Line2
+RegionSelector	Region0
+TestPatternGeneratorSelector	Region0
+TriggerSelector	FrameBurstStart
+UserSetSelector	Default
