@@ -1,3 +1,32 @@
-photos/
-dataset/
-processed/
+# Фотографии и датасеты
+/photos/
+/dataset/
+/processed/
+
+# PyCharm
+.idea/
+*.iml
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Сборка
+build/
+dist/
+*.egg-info/
+
+# Тесты
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Системные файлы
+.DS_Store
+Thumbs.db
