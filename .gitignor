@@ -1,0 +1,16 @@
+photos/
+
+dataset/
+processed/1/boards_wide
+processed/2/boards_wide
+processed/3/boards_wide
+processed/4/boards_wide
+processed/5/boards_wide
+processed/6/boards_wide
+
+processed/1/debug
+processed/2/debug
+processed/3/debug
+processed/4/debug
+processed/5/debug
+processed/6/debug
