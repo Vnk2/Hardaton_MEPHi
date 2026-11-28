@@ -1,2 +1,4 @@
 /dataset_yolo/
 /new_data/
+best.pt
+yolo26n-cls.pt
