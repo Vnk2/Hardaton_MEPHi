@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "rgb_size_wh": [
+    4024,
+    3036
+  ],
+  "ir_size_wh": [
+    640,
+    480
+  ],
+  "metric_available": false,
+  "rejected_boards": [],
+  "hotspots": [
+    {
+      "hotspot_id": 1,
+      "ir_xy": [
+        569.2666625976562,
+        146.97666931152344
+      ],
+      "rgb_xy": [
+        2817.0890775871508,
+        1305.7994798122486
+      ],
+      "board_ids": []
+    },
+    {
+      "hotspot_id": 2,
+      "ir_xy": [
+        604.0028686523438,
+        146.27349853515625
+      ],
+      "rgb_xy": [
+        2902.368079539305,
+        1303.903487946557
+      ],
+      "board_ids": []
+    }
+  ],
+  "boards": [],
+  "board_count": 0,
+  "hotspot_count": 2,
+  "candidate_count": 0,
+  "complete_board_count": 0,
+  "result_image_path": "result.png",
+  "created_at": "2026-11-29T14:57:04.156165+00:00",
+  "run_id": "20261129T145704_156165Z",
+  "unmatched_hotspot_ids": [
+    1,
+    2
+  ]
+}
