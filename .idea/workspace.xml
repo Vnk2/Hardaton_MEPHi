@@ -4,373 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d88e748f-6f42-4997-ac88-775b6c2bb505" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000002_rgb_20261128_181740_952_board_6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000003_rgb_20261128_181811_101_board_6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000004_rgb_20261128_181833_217_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000005_rgb_20261128_181859_672_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000006_rgb_20261128_181923_524_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000007_rgb_20261128_181948_311_board_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000008_rgb_20261128_182015_779_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000010_rgb_20261128_182117_047_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000011_rgb_20261128_182139_651_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000012_rgb_20261128_182210_487_board_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000013_rgb_20261128_182229_935_board_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000017_rgb_20261128_182340_918_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000018_rgb_20261128_182401_907_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000019_rgb_20261128_182425_989_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/000020_rgb_20261128_182445_705_board_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_10_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_12_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_13_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_14_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_15_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_16_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_1_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_3_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_4_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_5_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_6_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_7_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_8_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/1_9_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 16.51.32.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 17.50.57.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 17.52.12.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 18.51.56.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_10_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_11_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_12_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_13_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_14_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_15_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_16_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_17_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_1_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_2_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_3_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_4_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_5_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_6_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_7_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_8_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/boards_wide/1_9_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_10.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_11.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_12.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_13.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_14.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_15.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_16.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_17.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/box/1_9.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_10_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_11_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_12_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_13_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_14_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_15_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_16_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_17_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_1_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_2_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_3_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_4_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_5_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_6_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_7_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_8_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/1/debug/1_9_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000002_rgb_20261128_181740_952_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000003_rgb_20261128_181811_101_board_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000004_rgb_20261128_181833_217_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000006_rgb_20261128_181923_524_board_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000007_rgb_20261128_181948_311_board_4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000008_rgb_20261128_182015_779_board_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000010_rgb_20261128_182117_047_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000011_rgb_20261128_182139_651_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000012_rgb_20261128_182210_487_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000013_rgb_20261128_182229_935_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000016_rgb_20261128_182310_028_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000017_rgb_20261128_182340_918_board_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000018_rgb_20261128_182401_907_board_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000019_rgb_20261128_135811_701_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000019_rgb_20261128_182425_989_board_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000021_rgb_20261128_135858_048_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000022_rgb_20261128_135914_790_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000023_rgb_20261128_135926_157_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000024_rgb_20261128_140012_427_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000025_rgb_20261128_140030_669_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/000026_rgb_20261128_140052_562_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 16.51.20.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 17.50.48.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 17.52.50.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 18.52.08.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 18.53.28.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 18.55.32.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards_wide/000019_rgb_20261128_135811_701_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards_wide/000020_rgb_20261128_135848_833_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards_wide/000021_rgb_20261128_135858_048_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards_wide/000022_rgb_20261128_135914_790_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards_wide/000023_rgb_20261128_135926_157_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards_wide/000024_rgb_20261128_140012_427_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards_wide/000025_rgb_20261128_140030_669_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards_wide/000026_rgb_20261128_140052_562_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards_wide/000027_rgb_20261128_140114_829_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/boards_wide/000028_rgb_20261128_140129_766_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/box/000019_rgb_20261128_135811_701.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/box/000020_rgb_20261128_135848_833.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/box/000021_rgb_20261128_135858_048.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/box/000022_rgb_20261128_135914_790.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/box/000023_rgb_20261128_135926_157.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/box/000024_rgb_20261128_140012_427.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/box/000025_rgb_20261128_140030_669.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/box/000026_rgb_20261128_140052_562.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/box/000027_rgb_20261128_140114_829.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/box/000028_rgb_20261128_140129_766.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/debug/000019_rgb_20261128_135811_701_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/debug/000020_rgb_20261128_135848_833_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/debug/000021_rgb_20261128_135858_048_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/debug/000022_rgb_20261128_135914_790_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/debug/000023_rgb_20261128_135926_157_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/debug/000024_rgb_20261128_140012_427_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/debug/000025_rgb_20261128_140030_669_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/debug/000026_rgb_20261128_140052_562_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/debug/000027_rgb_20261128_140114_829_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/2/debug/000028_rgb_20261128_140129_766_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000002_rgb_20261128_181740_952_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000003_rgb_20261128_181811_101_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000004_rgb_20261128_181833_217_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000005_rgb_20261128_181859_672_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000006_rgb_20261128_181923_524_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000007_rgb_20261128_181948_311_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000008_rgb_20261128_182015_779_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000010_rgb_20261128_182117_047_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000011_rgb_20261128_182139_651_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000014_rgb_20261128_182246_533_board_4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000015_rgb_20261128_182258_413_board_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000016_rgb_20261128_182310_028_board_4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000017_rgb_20261128_182340_918_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000018_rgb_20261128_182401_907_board_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000019_rgb_20261128_182425_989_board_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000020_rgb_20261128_182445_705_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000029_rgb_20261128_140226_794_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000030_rgb_20261128_140240_988_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000031_rgb_20261128_140254_655_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000033_rgb_20261128_140320_574_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000034_rgb_20261128_140329_942_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000035_rgb_20261128_140410_350_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000036_rgb_20261128_140420_720_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/000037_rgb_20261128_140433_615_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 16.51.27.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 17.50.33.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 18.55.38.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards_wide/000029_rgb_20261128_140226_794_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards_wide/000030_rgb_20261128_140240_988_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards_wide/000031_rgb_20261128_140254_655_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards_wide/000032_rgb_20261128_140308_654_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards_wide/000033_rgb_20261128_140320_574_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards_wide/000034_rgb_20261128_140329_942_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards_wide/000035_rgb_20261128_140410_350_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards_wide/000036_rgb_20261128_140420_720_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/boards_wide/000037_rgb_20261128_140433_615_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/box/000029_rgb_20261128_140226_794.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/box/000030_rgb_20261128_140240_988.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/box/000031_rgb_20261128_140254_655.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/box/000032_rgb_20261128_140308_654.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/box/000033_rgb_20261128_140320_574.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/box/000034_rgb_20261128_140329_942.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/box/000035_rgb_20261128_140410_350.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/box/000036_rgb_20261128_140420_720.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/box/000037_rgb_20261128_140433_615.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/debug/000029_rgb_20261128_140226_794_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/debug/000030_rgb_20261128_140240_988_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/debug/000031_rgb_20261128_140254_655_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/debug/000032_rgb_20261128_140308_654_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/debug/000033_rgb_20261128_140320_574_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/debug/000034_rgb_20261128_140329_942_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/debug/000035_rgb_20261128_140410_350_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/debug/000036_rgb_20261128_140420_720_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/3/debug/000037_rgb_20261128_140433_615_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000002_rgb_20261128_181740_952_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000003_rgb_20261128_181811_101_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000004_rgb_20261128_181833_217_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000005_rgb_20261128_181859_672_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000006_rgb_20261128_181923_524_board_6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000008_rgb_20261128_182015_779_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000009_rgb_20261128_182110_249_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000010_rgb_20261128_182117_047_board_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000011_rgb_20261128_182139_651_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000012_rgb_20261128_182210_487_board_4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000013_rgb_20261128_182229_935_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000015_rgb_20261128_182258_413_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000016_rgb_20261128_182310_028_board_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000017_rgb_20261128_182340_918_board_6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000019_rgb_20261128_182425_989_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/000020_rgb_20261128_182445_705_board_6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/img.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/img_1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/img_2.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/img_4.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/img_5.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/img_6.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/img_7.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/img_8.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 16.51.08.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards_wide/000038_rgb_20261128_140528_153_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards_wide/000039_rgb_20261128_140543_441_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards_wide/000040_rgb_20261128_140600_491_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards_wide/000041_rgb_20261128_140610_062_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards_wide/000042_rgb_20261128_140616_559_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards_wide/000043_rgb_20261128_140627_040_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards_wide/000044_rgb_20261128_140634_237_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards_wide/000045_rgb_20261128_140643_946_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/boards_wide/000046_rgb_20261128_140652_029_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/box/000038_rgb_20261128_140528_153.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/box/000039_rgb_20261128_140543_441.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/box/000040_rgb_20261128_140600_491.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/box/000041_rgb_20261128_140610_062.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/box/000042_rgb_20261128_140616_559.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/box/000043_rgb_20261128_140627_040.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/box/000044_rgb_20261128_140634_237.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/box/000045_rgb_20261128_140643_946.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/box/000046_rgb_20261128_140652_029.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/debug/000038_rgb_20261128_140528_153_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/debug/000039_rgb_20261128_140543_441_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/debug/000040_rgb_20261128_140600_491_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/debug/000041_rgb_20261128_140610_062_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/debug/000042_rgb_20261128_140616_559_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/debug/000043_rgb_20261128_140627_040_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/debug/000044_rgb_20261128_140634_237_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/debug/000045_rgb_20261128_140643_946_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/4/debug/000046_rgb_20261128_140652_029_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000002_rgb_20261128_181740_952_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000003_rgb_20261128_181811_101_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000004_rgb_20261128_181833_217_board_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000006_rgb_20261128_181923_524_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000007_rgb_20261128_181948_311_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000008_rgb_20261128_182015_779_board_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000010_rgb_20261128_182117_047_board_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000011_rgb_20261128_182139_651_board_4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000012_rgb_20261128_182210_487_board_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000013_rgb_20261128_182229_935_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000014_rgb_20261128_182246_533_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000015_rgb_20261128_182258_413_board_6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000016_rgb_20261128_182310_028_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000017_rgb_20261128_182340_918_board_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000018_rgb_20261128_182401_907_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/000019_rgb_20261128_182425_989_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/img.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/img_1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/img_2.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/img_3.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/img_4.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/img_5.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/img_7.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 16.51.01.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards_wide/000047_rgb_20261128_140810_141_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards_wide/000048_rgb_20261128_140820_361_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards_wide/000049_rgb_20261128_140827_736_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards_wide/000050_rgb_20261128_140835_023_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards_wide/000051_rgb_20261128_140840_819_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards_wide/000052_rgb_20261128_140851_310_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards_wide/000053_rgb_20261128_140901_744_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/boards_wide/000054_rgb_20261128_140908_189_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/box/000047_rgb_20261128_140810_141.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/box/000048_rgb_20261128_140820_361.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/box/000049_rgb_20261128_140827_736.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/box/000050_rgb_20261128_140835_023.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/box/000051_rgb_20261128_140840_819.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/box/000052_rgb_20261128_140851_310.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/box/000053_rgb_20261128_140901_744.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/box/000054_rgb_20261128_140908_189.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/debug/000047_rgb_20261128_140810_141_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/debug/000048_rgb_20261128_140820_361_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/debug/000049_rgb_20261128_140827_736_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/debug/000050_rgb_20261128_140835_023_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/debug/000051_rgb_20261128_140840_819_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/debug/000052_rgb_20261128_140851_310_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/debug/000053_rgb_20261128_140901_744_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/5/debug/000054_rgb_20261128_140908_189_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000002_rgb_20261128_181740_952_board_4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000003_rgb_20261128_181811_101_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000004_rgb_20261128_181833_217_board_6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000005_rgb_20261128_181859_672_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000006_rgb_20261128_181923_524_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000007_rgb_20261128_181948_311_board_6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000008_rgb_20261128_182015_779_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000010_rgb_20261128_182117_047_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000011_rgb_20261128_182139_651_board_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000012_rgb_20261128_182210_487_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000013_rgb_20261128_182229_935_board_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000015_rgb_20261128_182258_413_board_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000016_rgb_20261128_182310_028_board_6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000017_rgb_20261128_182340_918_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000018_rgb_20261128_182401_907_board_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000020_rgb_20261128_182445_705_board_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000056_rgb_20261128_141115_505_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000057_rgb_20261128_141126_609_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000059_rgb_20261128_141146_818_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000060_rgb_20261128_141203_932_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000061_rgb_20261128_141215_427_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000064_rgb_20261128_141237_492_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000065_rgb_20261128_141252_728_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000066_rgb_20261128_141301_141_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000067_rgb_20261128_141307_146_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/000068_rgb_20261128_141317_215_board.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 16.50.54.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 17.51.20.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards/╨б╨╜╨╕╨╝╨╛╨║ ╤Н╨║╤А╨░╨╜╨░ 2026-11-28 ╨▓ 18.55.42.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000056_rgb_20261128_141115_505_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000057_rgb_20261128_141126_609_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000058_rgb_20261128_141137_018_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000059_rgb_20261128_141146_818_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000060_rgb_20261128_141203_932_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000061_rgb_20261128_141215_427_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000062_rgb_20261128_141225_856_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000063_rgb_20261128_141232_476_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000064_rgb_20261128_141237_492_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000065_rgb_20261128_141252_728_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000066_rgb_20261128_141301_141_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000067_rgb_20261128_141307_146_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/boards_wide/000068_rgb_20261128_141317_215_wide.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000056_rgb_20261128_141115_505.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000057_rgb_20261128_141126_609.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000058_rgb_20261128_141137_018.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000059_rgb_20261128_141146_818.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000060_rgb_20261128_141203_932.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000061_rgb_20261128_141215_427.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000062_rgb_20261128_141225_856.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000063_rgb_20261128_141232_476.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000064_rgb_20261128_141237_492.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000065_rgb_20261128_141252_728.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000066_rgb_20261128_141301_141.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000067_rgb_20261128_141307_146.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/box/000068_rgb_20261128_141317_215.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000056_rgb_20261128_141115_505_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000057_rgb_20261128_141126_609_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000058_rgb_20261128_141137_018_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000059_rgb_20261128_141146_818_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000060_rgb_20261128_141203_932_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000061_rgb_20261128_141215_427_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000062_rgb_20261128_141225_856_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000063_rgb_20261128_141232_476_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000064_rgb_20261128_141237_492_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000065_rgb_20261128_141252_728_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000066_rgb_20261128_141301_141_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000067_rgb_20261128_141307_146_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_data/processed/6/debug/000068_rgb_20261128_141317_215_debug.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/predict.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/train.py" afterDir="false" />
-    </list>
+    <list default="true" id="d88e748f-6f42-4997-ac88-775b6c2bb505" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -388,61 +22,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="6.393623552862046E-19" />
-      <entry key="MS500" value="2.2969387390473314E-4" />
-      <entry key="S2" value="0.1231083053619438" />
-      <entry key="S5" value="0.4326283161550493" />
-      <entry key="S10" value="0.657744871629608" />
-      <entry key="S30" value="0.8696854860050419" />
-      <entry key="S60" value="0.9496024319602185" />
-      <entry key="M2" value="1.7725562237867025" />
-      <entry key="M5" value="11.304675621104197" />
-      <entry key="M10" value="27.935047736665783" />
-      <entry key="M15" value="43.00486414533862" />
-      <entry key="M30" value="88.64263744137423" />
-      <entry key="H1" value="170.57715779663008" />
-      <entry key="H2" value="280.8480836602041" />
-      <entry key="H4" value="385.7064646120333" />
-      <entry key="D1" value="524.0943330291416" />
-      <entry key="W1" value="554.6663751184763" />
+      <entry key="MS100" value="7.794997469576639E-48" />
+      <entry key="MS500" value="3.7875920447154565E-10" />
+      <entry key="S2" value="0.004413416647316706" />
+      <entry key="S5" value="0.12844509548738237" />
+      <entry key="S10" value="0.7257728926064783" />
+      <entry key="S30" value="5.9699829475429675" />
+      <entry key="S60" value="17.533134530658614" />
+      <entry key="M2" value="40.84345672586722" />
+      <entry key="M5" value="99.19436667188853" />
+      <entry key="M10" value="176.5355565874175" />
+      <entry key="M15" value="236.10281657474283" />
+      <entry key="M30" value="358.92462895731546" />
+      <entry key="H1" value="508.2999937422404" />
+      <entry key="H2" value="679.0849824481421" />
+      <entry key="H4" value="838.0672519932596" />
+      <entry key="D1" value="1052.9359217632668" />
+      <entry key="W1" value="1101.4871750625903" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0000000000120584" />
-      <entry key="M2" value="1.0000057610069966" />
-      <entry key="M5" value="1.0168501894625364" />
-      <entry key="M10" value="1.2965625401852297" />
-      <entry key="M15" value="1.8531723128849102" />
-      <entry key="M30" value="3.9080298886132887" />
-      <entry key="H1" value="7.682348528155896" />
-      <entry key="H2" value="13.220550766276402" />
-      <entry key="H4" value="19.257768908962273" />
-      <entry key="D1" value="28.414637726204685" />
-      <entry key="W1" value="30.610724442432378" />
+      <entry key="S5" value="1.0000000008991132" />
+      <entry key="S10" value="1.0000301018670967" />
+      <entry key="S30" value="1.0359648834564559" />
+      <entry key="S60" value="1.2520665063696192" />
+      <entry key="M2" value="1.8801272038103043" />
+      <entry key="M5" value="4.303966693674485" />
+      <entry key="M10" value="7.637773332341178" />
+      <entry key="M15" value="10.067129531644479" />
+      <entry key="M30" value="15.095169829208327" />
+      <entry key="H1" value="21.498091898830715" />
+      <entry key="H2" value="29.40770904613136" />
+      <entry key="H4" value="37.65747170287354" />
+      <entry key="D1" value="50.34226046789265" />
+      <entry key="W1" value="53.44691874286547" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.1544996350096024E-9" />
-      <entry key="MS500" value="0.01863226626034608" />
-      <entry key="S2" value="0.4800316747299957" />
-      <entry key="S5" value="1.08649465293932" />
-      <entry key="S10" value="1.4637488352534986" />
-      <entry key="S30" value="1.7995229375725492" />
-      <entry key="S60" value="1.9137649357576743" />
-      <entry key="M2" value="2.7543015502332713" />
-      <entry key="M5" value="12.313123374967367" />
-      <entry key="M10" value="29.22466440498883" />
-      <entry key="M15" value="44.8507459439503" />
-      <entry key="M30" value="92.54311081494903" />
-      <entry key="H1" value="178.2527812592578" />
-      <entry key="H2" value="294.06342396678394" />
-      <entry key="H4" value="404.9607199500856" />
-      <entry key="D1" value="552.5081710089627" />
-      <entry key="W1" value="585.2769782164514" />
+      <entry key="MS100" value="1.974611137087586E-6" />
+      <entry key="MS500" value="0.07229301179166116" />
+      <entry key="S2" value="0.5226852791580109" />
+      <entry key="S5" value="0.8937372352846192" />
+      <entry key="S10" value="1.5825316759322496" />
+      <entry key="S30" value="6.882248241121628" />
+      <entry key="S60" value="18.67251029494065" />
+      <entry key="M2" value="42.63552587444574" />
+      <entry key="M5" value="103.43967944706019" />
+      <entry key="M10" value="184.13195339195929" />
+      <entry key="M15" value="246.13688616141843" />
+      <entry key="M30" value="373.9973943044472" />
+      <entry key="H1" value="529.7827943497617" />
+      <entry key="H2" value="708.4824990979328" />
+      <entry key="H4" value="875.7183604940232" />
+      <entry key="D1" value="1103.2768143046017" />
+      <entry key="W1" value="1154.9338879697948" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -471,7 +105,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "developer-3",
-    "last_opened_file_path": "C:/Users/Honor/PycharmProjects/hardaton/new_data/processed",
+    "last_opened_file_path": "C:/Users/Honor/PycharmProjects/hardaton",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -484,9 +118,9 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Honor\PycharmProjects\hardaton" />
       <recent name="C:\Users\Honor\PycharmProjects\hardaton\new_data\processed" />
       <recent name="C:\Users\Honor\PycharmProjects\hardaton\new_data\processed\boards" />
-      <recent name="C:\Users\Honor\PycharmProjects\hardaton" />
       <recent name="C:\Users\Honor\PycharmProjects\hardaton\processed\2\boards" />
       <recent name="C:\Users\Honor\PycharmProjects\hardaton\processed\1\boards" />
     </key>
@@ -512,7 +146,10 @@
       <workItem from="1795884820006" duration="2493000" />
       <workItem from="1795898648697" duration="1171000" />
       <workItem from="1795899849239" duration="454000" />
-      <workItem from="1795900320745" duration="1232000" />
+      <workItem from="1795900320745" duration="1721000" />
+      <workItem from="1795902064300" duration="94000" />
+      <workItem from="1795902173190" duration="3628000" />
+      <workItem from="1795940214232" duration="416000" />
     </task>
     <servers />
   </component>
@@ -522,13 +159,13 @@
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Hardaton$box.coverage" NAME="box Coverage Results" MODIFIED="1795870464267" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Hardaton$color_camera.coverage" NAME="color_camera Coverage Results" MODIFIED="1795879484277" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Hardaton$predict.coverage" NAME="predict Coverage Results" MODIFIED="1795887081426" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$predict.coverage" NAME="predict Coverage Results" MODIFIED="1795901642166" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Hardaton$absolut_new_cutter.coverage" NAME="absolut_new_cutter Coverage Results" MODIFIED="1795879852565" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Hardaton$warm_connection.coverage" NAME="warm_connection Coverage Results" MODIFIED="1795861986697" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Hardaton$train.coverage" NAME="train Coverage Results" MODIFIED="1795901220672" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$warm_connection.coverage" NAME="warm_connection Coverage Results" MODIFIED="1795940267138" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Hardaton$new_cut.coverage" NAME="new_cut Coverage Results" MODIFIED="1795873260211" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Hardaton$change_color.coverage" NAME="change_color Coverage Results" MODIFIED="1795863591537" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Hardaton$main.coverage" NAME="main Coverage Results" MODIFIED="1795872344624" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$main.coverage" NAME="main Coverage Results" MODIFIED="1795903719341" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Hardaton$cutting.coverage" NAME="cutting Coverage Results" MODIFIED="1795879689942" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

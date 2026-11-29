@@ -43,9 +43,11 @@ for result in results:
     print("-------------------------")
 
     best_index = probabilities.top1
-
-    print("ИТОГ:", result.names[best_index])
-    print(
-        "Уверенность:",
-        f"{float(probabilities.top1conf):.2%}"
-    )
+    if(probabilities.top1conf < 60):
+        print("Итог: греется не плата")
+    else:
+        print("ИТОГ:", result.names[best_index])
+        print(
+            "Уверенность:",
+            f"{float(probabilities.top1conf):.2%}"
+        )
