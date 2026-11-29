@@ -9,7 +9,7 @@ from transform import load_transform, transform_hotspots
 from crop import crop_board
 
 FOLDER = Path(__file__).resolve().parent
-PADDING = 10  # RGB pixels; increase if calibration error is larger
+PADDING = 30  # RGB pixels; increase if calibration error is larger
 
 
 def main():
@@ -53,7 +53,17 @@ def main():
             cv2.drawMarker(result, tuple(np.rint(p_rgb).astype(int)), color,
                            cv2.MARKER_CROSS, 16, 2)
         if not inside:
-            print("Нагрев вне найденных контуров:", p_ir)
+            distances = [
+                cv2.pointPolygonTest(c, tuple(map(float, p_ir)), True)
+                for c in boards_ir
+            ]
+            print(
+                "Горячая точка IR", p_ir,
+                "проекция RGB", p_rgb,
+                "найдено контуров", len(boards_ir),
+                "расстояние до ближайшего контура, px", max(distances, default=None),
+                flush=True,
+            )
 
     saved = 0
     for i, contour_ir in enumerate(boards_ir, start=1):

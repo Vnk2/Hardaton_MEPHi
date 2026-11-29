@@ -161,7 +161,7 @@ if not finished:
     raise SystemExit("Калибровка отменена")
 
 
-# Вычисление гомографии
+#Вычисление гомографии
 points_ir = np.float32(points_ir)
 points_rgb = np.float32(points_rgb)
 

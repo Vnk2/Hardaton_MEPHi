@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d88e748f-6f42-4997-ac88-775b6c2bb505" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/calibration.py" beforeDir="false" afterPath="$PROJECT_DIR$/calibration.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/contours.py" beforeDir="false" afterPath="$PROJECT_DIR$/contours.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000004048403" />
+      <entry key="MS500" value="1.0209631597637854" />
+      <entry key="S2" value="1.3805083452098394" />
+      <entry key="S5" value="1.6794314945720314" />
+      <entry key="S10" value="1.8242763459981317" />
+      <entry key="S30" value="1.9376144376825963" />
+      <entry key="S60" value="1.968695333198006" />
+      <entry key="M2" value="2.046790812382385" />
+      <entry key="M5" value="3.6722418433548527" />
+      <entry key="M10" value="16.195277188685246" />
+      <entry key="M15" value="43.80748334621553" />
+      <entry key="M30" value="154.84161233341416" />
+      <entry key="H1" value="342.9684404819274" />
+      <entry key="H2" value="573.1424755046378" />
+      <entry key="H4" value="790.4900138830211" />
+      <entry key="D1" value="1089.4506478363955" />
+      <entry key="W1" value="1157.9519469443778" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.043230703926051E-132" />
+      <entry key="S5" value="2.771350202691154E-53" />
+      <entry key="S10" value="5.264361502301256E-27" />
+      <entry key="S30" value="1.7395966720847866E-9" />
+      <entry key="S60" value="4.170847279109471E-5" />
+      <entry key="M2" value="0.00645912152649617" />
+      <entry key="M5" value="0.1449104727711987" />
+      <entry key="M10" value="0.7640208057795157" />
+      <entry key="M15" value="1.9291520242625835" />
+      <entry key="M30" value="6.462853024660411" />
+      <entry key="H1" value="14.280796851539282" />
+      <entry key="H2" value="24.412395403266235" />
+      <entry key="H4" value="34.935549603023276" />
+      <entry key="D1" value="51.24214370131224" />
+      <entry key="W1" value="55.27876796995391" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.3452356694025192E-5" />
+      <entry key="MS500" value="0.13577895516390265" />
+      <entry key="S2" value="0.9489341082603746" />
+      <entry key="S5" value="1.4740798332637965" />
+      <entry key="S10" value="1.7150262023915979" />
+      <entry key="S30" value="1.8996102939909265" />
+      <entry key="S60" value="1.9495265845050034" />
+      <entry key="M2" value="2.0434852013153866" />
+      <entry key="M5" value="3.812242398568435" />
+      <entry key="M10" value="16.95406994380818" />
+      <entry key="M15" value="45.729664954690456" />
+      <entry key="M30" value="161.29458848133464" />
+      <entry key="H1" value="357.23894682039946" />
+      <entry key="H2" value="597.5463419165446" />
+      <entry key="H4" value="825.4196216251955" />
+      <entry key="D1" value="1140.691391182158" />
+      <entry key="W1" value="1213.2305008304618" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MjFMn8cP5qwVbCqHnRI96ex9BU" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.absolut_new_cutter.executor": "Run",
+    "Python.box.executor": "Run",
+    "Python.calibration.executor": "Run",
+    "Python.change_color.executor": "Run",
+    "Python.color_camera.executor": "Run",
+    "Python.cutting.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.new_cut.executor": "Run",
+    "Python.predict.executor": "Run",
+    "Python.train.executor": "Run",
+    "Python.warm_connection.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "developer-4",
+    "last_opened_file_path": "C:/Users/Honor/PycharmProjects/hardaton",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Honor\PycharmProjects\hardaton" />
+      <recent name="C:\Users\Honor\PycharmProjects\hardaton\new_data\processed" />
+      <recent name="C:\Users\Honor\PycharmProjects\hardaton\new_data\processed\boards" />
+      <recent name="C:\Users\Honor\PycharmProjects\hardaton\processed\2\boards" />
+      <recent name="C:\Users\Honor\PycharmProjects\hardaton\processed\1\boards" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d88e748f-6f42-4997-ac88-775b6c2bb505" name="Changes" comment="" />
+      <created>1795856025529</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795856025529</updated>
+      <workItem from="1795856026575" duration="3178000" />
+      <workItem from="1795859297088" duration="507000" />
+      <workItem from="1795859818760" duration="19857000" />
+      <workItem from="1795884716308" duration="81000" />
+      <workItem from="1795884820006" duration="2493000" />
+      <workItem from="1795898648697" duration="1171000" />
+      <workItem from="1795899849239" duration="454000" />
+      <workItem from="1795900320745" duration="1721000" />
+      <workItem from="1795902064300" duration="94000" />
+      <workItem from="1795902173190" duration="3628000" />
+      <workItem from="1795940214232" duration="4116000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Hardaton$box.coverage" NAME="box Coverage Results" MODIFIED="1795870464267" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$color_camera.coverage" NAME="color_camera Coverage Results" MODIFIED="1795879484277" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$predict.coverage" NAME="predict Coverage Results" MODIFIED="1795940812897" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$absolut_new_cutter.coverage" NAME="absolut_new_cutter Coverage Results" MODIFIED="1795879852565" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$train.coverage" NAME="train Coverage Results" MODIFIED="1795901220672" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$warm_connection.coverage" NAME="warm_connection Coverage Results" MODIFIED="1795940267138" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$new_cut.coverage" NAME="new_cut Coverage Results" MODIFIED="1795873260211" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$calibration.coverage" NAME="calibration Coverage Results" MODIFIED="1795942859058" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$change_color.coverage" NAME="change_color Coverage Results" MODIFIED="1795863591537" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$main.coverage" NAME="main Coverage Results" MODIFIED="1795944376875" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hardaton$cutting.coverage" NAME="cutting Coverage Results" MODIFIED="1795879689942" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
